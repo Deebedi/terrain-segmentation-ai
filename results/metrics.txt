@@ -1,0 +1,10 @@
+Mean IoU (mIoU): 0.646
+
+Per-class IoU:
+void: 0.619
+dirt/ground: 0.348
+grass/veg: 0.777
+tree: 0.881
+water/mud: 0.258
+sky: 0.842
+obstacle: 0.801
